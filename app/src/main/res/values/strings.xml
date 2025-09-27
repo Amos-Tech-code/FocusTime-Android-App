@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Focus Mate</string>
+    <string name="accessibility_service_description">FocusTime uses this accessibility service to help you stay focused by blocking distracting apps during your focus sessions. The service monitors which apps you open and prevents access to apps you\'ve selected to block.</string>
+</resources>
